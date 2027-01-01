@@ -1,2 +1,25 @@
-# bloom-releases
-Bloom release files (signed zip only)
+# Bloom
+
+자주 여는 앱과 폴더를 작은 꽃 하나에 담는 Windows용 무료 런처입니다. 필요할 때만 펼쳐지고, 어떤 창 위에서도 두 번이면 열립니다.
+
+### [🌸 소개 페이지 보기](https://yjk7509-cyber.github.io/bloom-releases/)
+
+### [⬇ 최신 버전 다운로드](https://github.com/yjk7509-cyber/bloom-releases/releases/latest)
+
+[![Bloom 소개 페이지 첫 화면](screen.png)](https://yjk7509-cyber.github.io/bloom-releases/)
+
+## 받아서 켜기
+
+1. 다운로드 페이지에서 `Bloom-<버전>-win64.zip`을 받습니다. `.sig` 파일은 자동 업데이트용이라 받지 않아도 됩니다.
+2. 원하는 폴더에 압축을 풀고 `Bloom.exe`를 실행합니다. Windows 10/11에서 설치 없이 켜집니다.
+
+처음 켜면 PC를 켤 때 같이 켜지도록 설정됩니다. 설정에서 끌 수 있습니다.
+
+## 쓰는 법
+
+- **담기**: 앱, 파일, 폴더, 바로가기, 브라우저 주소를 로고 가까이 끌어와 펼쳐진 팔에 놓습니다.
+- **열기**: 로고를 누르고 앱을 누릅니다. Ctrl을 빠르게 두 번 눌러도 펼쳐집니다.
+- **찾기**: 펼친 채로 이름을 치고 Enter를 누르면 첫 번째 항목이 열립니다.
+- **빼기**: 아이콘을 팔 밖으로 끌어냅니다. 3초 안에 되돌릴 수 있습니다.
+
+새 버전은 Bloom이 알아서 확인해 받아 둡니다. 설정 창의 "업데이트" 칸에서 [적용]을 누르면 바뀝니다.
